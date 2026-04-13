@@ -1,0 +1,38 @@
+{
+  "walletAddress": "0x1111111111111111111111111111111111111111",
+  "chain": "xlayer",
+  "positions": [
+    {
+      "symbol": "TOKENA",
+      "address": "0x1111111111111111111111111111111111111111",
+      "amount": 1200,
+      "priceUsd": 0.8,
+      "liquidityUsd": 30000,
+      "securityScore": 42,
+      "isStable": false,
+      "userFlags": [
+        "volatile"
+      ]
+    },
+    {
+      "symbol": "OKB",
+      "address": "0x2222222222222222222222222222222222222222",
+      "amount": 12,
+      "priceUsd": 54,
+      "liquidityUsd": 250000,
+      "securityScore": 90,
+      "isStable": false,
+      "userFlags": []
+    },
+    {
+      "symbol": "USDC",
+      "address": "0x3333333333333333333333333333333333333333",
+      "amount": 140,
+      "priceUsd": 1,
+      "liquidityUsd": 1000000,
+      "securityScore": 100,
+      "isStable": true,
+      "userFlags": []
+    }
+  ]
+}

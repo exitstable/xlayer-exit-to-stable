@@ -1,0 +1,23 @@
+{
+  "name": "xlayer-exit-to-stable",
+  "version": "0.1.0",
+  "description": "Skill Arena MVP for analyzing X Layer wallet risk and exiting volatile assets into stablecoins via an Agentic Wallet flow.",
+  "type": "module",
+  "scripts": {
+    "analyze": "node ./src/cli.js analyze ./examples/sample-wallet.json ./examples/sample-policy.json",
+    "plan": "node ./src/cli.js plan ./examples/sample-wallet.json ./examples/sample-policy.json",
+    "simulate": "node ./src/cli.js simulate ./examples/sample-wallet.json ./examples/sample-policy.json",
+    "execute": "node ./src/cli.js execute ./examples/sample-wallet.json ./examples/sample-policy.json --force",
+    "turn": "node ./src/cli.js turn ./examples/sample-wallet.json ./examples/sample-policy.json --message \"check my wallet\"",
+    "test": "node ./test/run.js"
+  },
+  "keywords": [
+    "xlayer",
+    "okx",
+    "onchainos",
+    "skill-arena",
+    "agentic-wallet",
+    "risk-management"
+  ],
+  "license": "MIT"
+}

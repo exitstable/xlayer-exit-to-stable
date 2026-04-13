@@ -1,0 +1,23 @@
+{
+  "targetStable": "USDC",
+  "mode": "auto_exit",
+  "allowAutoExit": true,
+  "preferredExitPercent": 60,
+  "maxSingleAssetWeight": 0.15,
+  "concentrationWarningWeight": 0.12,
+  "concentrationCriticalWeight": 0.2,
+  "maxSingleTxUsd": 25,
+  "maxSlippageBps": 150,
+  "mediumRiskMinScore": 35,
+  "highRiskMinScore": 60,
+  "recommendMinRiskScore": 60,
+  "autoExitMinRiskScore": 65,
+  "minStableBalanceUsd": 0.1,
+  "lowLiquidityUsdThreshold": 150000,
+  "criticalLiquidityUsdThreshold": 50000,
+  "securityWarningScore": 85,
+  "securityCriticalScore": 60,
+  "volatileSymbols": ["XDOG"],
+  "blockedSymbols": [],
+  "protectedSymbols": ["OKB"]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "X Layer Exit-to-Stable"
+  short_description: "De-risk X Layer wallets into stablecoins"
+  default_prompt: "Use $xlayer-exit-to-stable to analyze my X Layer wallet, propose a guarded stablecoin exit, and wait for confirmation before executing."
+
+policy:
+  allow_implicit_invocation: true

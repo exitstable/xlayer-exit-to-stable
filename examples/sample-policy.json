@@ -1,0 +1,14 @@
+{
+  "targetStable": "USDC",
+  "mode": "confirm_required",
+  "maxSingleAssetWeight": 0.4,
+  "maxSingleTxUsd": 500,
+  "maxDailyExitUsd": 1000,
+  "maxSlippageBps": 100,
+  "requireSecurityCheck": true,
+  "minStableBalanceUsd": 50,
+  "volatileSymbols": [
+    "TOKENA"
+  ],
+  "blockedSymbols": []
+}
